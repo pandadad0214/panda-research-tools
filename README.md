@@ -1,5 +1,7 @@
 # Panda Research Tools
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-pandadad0214-panda-research-tools-4d504771/badge.svg)](https://www.tensorblock.co/mcp/servers/github-pandadad0214-panda-research-tools-4d504771)
+
 <!-- mcp-name: io.github.pandadad0214/panda-research-tools -->
 
 Give Claude, Cursor or any MCP client 8 research-integrity tools: catch fake or retracted citations, search OpenAlex and PubMed, find experts, pull PDF tables, find Wayback snapshots and track topic trends. Each tool runs one public-data Apify Actor on your own Apify account and is priced per result. Part of the [Panda Federation](https://github.com/pandadad0214/panda-federation-tools) toolkit (40 tools in four focused servers).
