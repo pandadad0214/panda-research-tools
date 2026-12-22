@@ -6,6 +6,8 @@
 
 Give Claude, Cursor or any MCP client 8 research-integrity tools: catch fake or retracted citations, search OpenAlex and PubMed, find experts, pull PDF tables, find Wayback snapshots and track topic trends. Each tool runs one public-data Apify Actor on your own Apify account and is priced per result. Part of the [Panda Federation](https://github.com/pandadad0214/panda-federation-tools) toolkit (40 tools in four focused servers).
 
+> **What it is not:** not an AI essay writer or hosted SaaS — this is a free, MIT-licensed local Python MCP server (`uvx panda-research-tools`) for citation verification and official OpenAlex/PubMed search. **Pricing:** free to install; Apify Actor runs bill per event to your own Apify account ([live list rates](https://pandafederation.com/pricing.html)). **Product page:** [pandafederation.com/mcp.html](https://pandafederation.com/mcp.html).
+
 [![PyPI](https://img.shields.io/pypi/v/panda-research-tools)](https://pypi.org/project/panda-research-tools/)
 [![Latest Release](https://img.shields.io/github/v/release/pandadad0214/panda-research-tools?label=latest%20release)](https://github.com/pandadad0214/panda-research-tools/releases/latest)
 [![Umbrella](https://img.shields.io/badge/index-panda--federation--tools-blue)](https://github.com/pandadad0214/panda-federation-tools)
