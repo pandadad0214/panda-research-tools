@@ -4,7 +4,7 @@
 
 <!-- mcp-name: io.github.pandadad0214/panda-research-tools -->
 
-Give Claude, Cursor or any MCP client 8 research-integrity tools: catch fake or retracted citations, search OpenAlex and PubMed, find experts, pull PDF tables, find Wayback snapshots and track topic trends. Each tool runs one public-data Apify Actor on your own Apify account and is priced per result. Part of the [Panda Federation](https://github.com/pandadad0214/panda-federation-tools) toolkit (42 tools in four focused servers).
+Give Claude, Cursor or any MCP client 10 research-integrity and document tools: catch fake or retracted citations, search OpenAlex and PubMed, find experts, pull PDF tables, find Wayback snapshots and track topic trends. Each tool runs one public-data Apify Actor on your own Apify account and is priced per result. Part of the [Panda Federation](https://github.com/pandadad0214/panda-federation-tools) toolkit (48 tools in four focused servers).
 
 > **What it is not:** not an AI essay writer or hosted SaaS — this is a free, MIT-licensed local Python MCP server (`uvx panda-research-tools`) for citation verification and official OpenAlex/PubMed search. **Pricing:** free to install; Apify Actor runs bill per event to your own Apify account ([live list rates](https://pandafederation.com/pricing.html)). **Product page:** [pandafederation.com/mcp.html](https://pandafederation.com/mcp.html).
 
@@ -49,7 +49,7 @@ uvx panda-research-tools
 | Do not use when | The task is about federal money (use `panda-public-funding-tools`), sales leads (`panda-leads-tools`) or site/email safety (`panda-web-security-tools`). |
 | Install | `uvx panda-research-tools` (stdio, Python 3.11+) |
 | Auth | `APIFY_TOKEN` env var; runs bill to that Apify account. |
-| Tools | 8, listed under [Tools](#tools-8) |
+| Tools | 10, listed under [Tools](#tools-10) |
 | Outputs | JSON rows plus a one-line `summary` / `agentSummary`; Excel/CSV files on the Apify run. |
 | Side effects and cost | Starts Apify runs; pay per result; empty runs are not charged per result; `run_max_charge_usd` caps each call. Read-only toward third-party sites. |
 
@@ -88,7 +88,7 @@ gemini extensions install https://github.com/pandadad0214/panda-research-tools
 
 The extension prompts for `APIFY_TOKEN` on install and launches the server with `uvx panda-research-tools`. Gallery listing is automatic once this public repo carries the `gemini-cli-extension` topic and a root `gemini-extension.json` (crawled daily).
 
-## Tools (8)
+## Tools (10)
 
 - `reference_checker`: fake/AI-hallucinated and retracted citation check, then APA/MLA/BibTeX for the verified ones
 - `citation_formatter`: IDs or messy references into 6 styles, BibTeX and RIS
@@ -98,6 +98,8 @@ The extension prompts for `APIFY_TOKEN` on install and launches the server with 
 - `pdf_table_extractor`: PDF tables to Excel/CSV, with bank-statement and financial-report presets
 - `wayback_snapshot_finder`
 - `topic_trends_tracker`
+- `bulk_file_image_downloader`: bulk file and image downloader from URLs or datasets with MIME filter, SHA-256 dedupe and KV Store URLs
+- `manual_remake`: rewrite confusing PDF or photo manuals into clear printable English PDFs (free sample, Text-only $9, Standard $39)
 
 Each tool runs one Apify Actor on your account. Empty runs are not charged per result; every call is capped by `run_max_charge_usd`. Full schemas and prices: [umbrella README](https://github.com/pandadad0214/panda-federation-tools#domain-tool-lists).
 
