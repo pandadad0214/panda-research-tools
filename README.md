@@ -44,7 +44,7 @@ uvx panda-research-tools
 
 | Field | Value |
 | --- | --- |
-| Purpose | Focused MCP server with 8 research-integrity tools: catch fake or retracted citations, search OpenAlex and PubMed, find experts, pull PDF tables, find Wayback snapshots and track topic trends. |
+| Purpose | Focused MCP server with 10 research-integrity tools: catch fake or retracted citations, search OpenAlex and PubMed, find experts, pull PDF tables, find Wayback snapshots and track topic trends. |
 | Use when | A task needs verified scholarly sources: citation checks, literature or PubMed search, expert finding, PDF tables, archived page snapshots or topic trends. |
 | Do not use when | The task is about federal money (use `panda-public-funding-tools`), sales leads (`panda-leads-tools`) or site/email safety (`panda-web-security-tools`). |
 | Install | `uvx panda-research-tools` (stdio, Python 3.11+) |
