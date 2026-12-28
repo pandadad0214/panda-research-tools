@@ -105,6 +105,40 @@ Each tool runs one Apify Actor on your account. Empty runs are not charged per r
 
 No install? The hosted [Academic Research MCP Server](https://apify.com/pandadad0214/panda-research-mcp) serves 4 of these tools at one URL, and a normal run there tries one tool so you can see real output first.
 
+## Rate limits, errors, and output shape
+
+- **No double-charge retries:** Inherits `panda-federation-tools` retry behavior—only pre-run failures where no Actor run started (HTTP `429` rate limits and connection errors, up to 2 attempts) are retried, honoring `Retry-After` headers capped at 30s.
+- **Fresh runs & free keyless option:** Every tool runs fresh on your `APIFY_TOKEN` (empty runs are not charged per result). For free, keyless, edge-cached lookups (9 tools including USGS Earthquakes), use `https://mcp.pandafederation.com/mcp` (policy & worked examples at `https://mcp.pandafederation.com/metadata.json`).
+- **Worked JSON output shape (success):**
+
+```json
+{
+  "actor": "pandadad0214/academic-reference-checker",
+  "count": 1,
+  "agentSummary": "reference_checker: returned 1 item(s) from pandadad0214/academic-reference-checker.",
+  "items": [
+    {
+      "status": "verified",
+      "doi": "10.1038/nature12373",
+      "title": "Nanometre-scale thermometry in a living cell"
+    }
+  ]
+}
+```
+
+- **Structured error payload (`isError: true`):**
+
+```json
+{
+  "error": "Apify rate limit reached. Retry after 12s.",
+  "code": "rate_limited",
+  "status": 429,
+  "retryable": true,
+  "retry_after_seconds": 12.0,
+  "actor": "pandadad0214/academic-reference-checker"
+}
+```
+
 ## Sibling domain servers
 
 - [`panda-public-funding-tools`](https://github.com/pandadad0214/panda-public-funding-tools) — Public money, filings and safety monitors: grants, contracts, SAM.gov bids, SBIR/STTR topics, SEC financials, clinical trials, Federal Register, recalls, VIN decode, EU tenders.
