@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "panda-research-tools"
-version = "0.2.2"
+version = "0.2.3"
 description = "Panda Research Tools (10 tools): citation checks, OpenAlex/PubMed search, experts, PDF tables, Wayback snapshots, topic trends, bulk file/image downloads and manual remake."
 readme = "README.md"
 license = "MIT"
@@ -27,7 +27,7 @@ dependencies = [
 ]
 
 [project.urls]
-"Website" = "https://pandafederation.com/mcp.html"
+"Website" = "https://pandafederation.com/mcp/panda-research-tools/"
 Homepage = "https://github.com/pandadad0214/panda-research-tools"
 Source = "https://github.com/pandadad0214/panda-research-tools"
 "Umbrella index" = "https://github.com/pandadad0214/panda-federation-tools"

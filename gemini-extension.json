@@ -1,6 +1,6 @@
 {
   "name": "panda-research-tools",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "description": "Scholarly integrity & docs MCP tools: citations, OpenAlex/PubMed, experts, PDF tables, Wayback, trends, bulk files, manual remake (10 tools).",
   "contextFileName": "GEMINI.md",
   "settings": [
