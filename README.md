@@ -1,5 +1,7 @@
 # Panda Research Tools
 
+[![pandadad0214/panda-research-tools MCP server](https://glama.ai/mcp/servers/pandadad0214/panda-research-tools/badges/score.svg)](https://glama.ai/mcp/servers/pandadad0214/panda-research-tools)
+
 [![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-pandadad0214-panda-research-tools-4d504771/badge.svg)](https://www.tensorblock.co/mcp/servers/github-pandadad0214-panda-research-tools-4d504771)
 
 <!-- mcp-name: io.github.pandadad0214/panda-research-tools -->
