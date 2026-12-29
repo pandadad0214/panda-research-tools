@@ -35,10 +35,8 @@ jobs:
           test "$(python3 -c 'import json;print(json.load(open("server.json"))["packages"][0]["version"])')" = "$v"
           test "$(python3 -c 'import json;print(json.load(open("server.json"))["packages"][0]["identifier"])')" = "panda-research-tools"
           grep -q "__version__ = \"$v\"" src/panda_research_tools/__init__.py
-      - name: Lint (ruff)
-        run: |
-          uv run --with ruff==0.17.3 ruff format --check .
-          uv run --with ruff==0.17.3 ruff check .
+      - name: Check uv.lock and Ruff before release
+        run: bash scripts/check-release.sh
       - run: uv build
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
