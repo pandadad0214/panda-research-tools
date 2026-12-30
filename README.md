@@ -55,6 +55,12 @@ uvx panda-research-tools
 | Outputs | JSON rows plus a one-line `summary` / `agentSummary`; Excel/CSV files on the Apify run. |
 | Side effects and cost | Starts Apify runs; pay per result; empty runs are not charged per result; `run_max_charge_usd` caps each call. Read-only toward third-party sites. |
 
+## Start-of-year checklist workflow
+
+Before turning a year-end manuscript into its final bibliography, use `wayback_snapshot_finder` to locate archived versions of web sources, `reference_checker` to check retractions and title mismatches, and `citation_formatter` to format the verified references. Treat a missing archived snapshot as unavailable evidence, not proof that a source is false.
+
+Start with one to three items and set `run_max_charge_usd` on each call.
+
 ## Other ways to install
 
 From the umbrella package (same tools):
