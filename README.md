@@ -61,6 +61,12 @@ Before turning a year-end manuscript into its final bibliography, use `wayback_s
 
 Start with one to three items and set `run_max_charge_usd` on each call.
 
+## Recurring check workflow
+
+Prepare for a research interview by building a small evidence table with `pubmed_evidence_table`, finding researchers who publish on the topic with `researcher_expert_finder`, and checking the cited papers with `reference_checker`.
+
+Start with one to three items and set `run_max_charge_usd` on each call.
+
 ## Other ways to install
 
 From the umbrella package (same tools):
