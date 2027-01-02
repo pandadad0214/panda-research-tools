@@ -38,6 +38,16 @@ uvx panda-research-tools
 2. **Add the server to your MCP client:** command `uvx`, args `["panda-research-tools"]`, env `APIFY_TOKEN` (Cursor JSON below).
 3. **Ask in plain words**, e.g. "Check these 12 references for fake or retracted papers and format the good ones in APA." Start with one or two inputs and read the `summary` / `agentSummary` line before widening.
 
+**Claude Desktop setup (local server):** Claude Desktop starts local servers from its config file, so **Add custom connector** is not used here (that option is only for remote servers with an `https://` URL, such as the free [remote MCP server](https://mcp.pandafederation.com/mcp)).
+
+1. Install [uv](https://docs.astral.sh/uv/) so the `uvx` command is available.
+2. Open Claude Desktop's settings: on macOS click the **Claude** menu, then **Settings...**; on Windows open **Settings**. Choose **Developer**, then **Edit Config**. This opens `claude_desktop_config.json` (macOS: `~/Library/Application Support/Claude/`, Windows: `%APPDATA%\Claude\`).
+3. Add the `panda-research-tools` entry from the JSON below inside `mcpServers`. If the file already lists other servers, add a comma between entries and keep the existing ones.
+4. Save the file, then fully quit Claude Desktop (macOS: Cmd+Q) and open it again.
+5. In a chat, click **+**, hover over **Connectors**, and choose **Manage connectors** to confirm `panda-research-tools` is listed.
+
+If Claude Desktop cannot find `uvx`, use its full path as the `command` (run `which uvx` on macOS or Linux, or `where uvx` on Windows).
+
 ```json
 {"mcpServers": {"panda-research-tools": {"command": "uvx", "args": ["panda-research-tools"], "env": {"APIFY_TOKEN": "apify_api_YOUR_TOKEN"}}}}
 ```
